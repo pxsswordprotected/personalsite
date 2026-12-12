@@ -3,9 +3,11 @@ layout: post
 title: "On The Importance of Doing Good Philosophy"
 ---
 
-Good philosophy is the upstream generator of good science, tech, and action.
+Good philosophy is the upstream generator of good science, tech, and action. "There is no such thing as philosophy-free science." — Daniel Dennett
 
 For good work you must do good philosophy.
+
+Philosophy sets the search space for everything downstream afterwards. “What we observe is not nature itself, but nature exposed to our method of questioning.” — Werner Heisenberg 
 
 All engineering/building co-arises with some type of philosophizing about what is good, what we are, etc. We need a breadcrumb trail from "what this is" to "what to do"
 
